@@ -1,3 +1,16 @@
-let work = "Git practice for collaboration";
+// script.js
 
-console.log(work);
+const menuIcon = document.getElementById("menuIcon");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuIcon.addEventListener("click", () => {
+
+  if(mobileMenu.style.display === "flex"){
+    mobileMenu.style.display = "none";
+  }
+
+  else{
+    mobileMenu.style.display = "flex";
+  }
+
+});
